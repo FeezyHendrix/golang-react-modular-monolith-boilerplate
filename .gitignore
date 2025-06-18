@@ -1,8 +1,6 @@
 # =============================================================================
 # Environment Variables & Secrets
 # =============================================================================
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -144,7 +142,6 @@ spa/storybook-static
 # IDEs & Editors
 # =============================================================================
 # Visual Studio Code
-.vscode/
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -335,3 +332,8 @@ cache/
 *.zip
 *.rar
 .claude
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
